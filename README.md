@@ -42,7 +42,7 @@ scRNAseqProject/
 
 1. Clone the repository:
    ```bash
-   git clone [https://github.com/Nuria/scRNAseqProject.git](https://github.com/Nuria/scRNAseqProject.git)
+   git clone [https://github.com/nplanasmartinez/scRNAseqProject.git](https://github.com/Nuria/scRNAseqProject.git)
    cd scRNAseqProject
    ```
 2. Create and activate a virtual environment:
