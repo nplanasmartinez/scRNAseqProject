@@ -7,3 +7,5 @@ leiden_final,paul15_clusters,8,0.33,0.581
 leiden_final,paul15_lineage,8,0.542,0.611
 louvain_final,paul15_clusters,10,0.354,0.575
 louvain_final,paul15_lineage,10,0.342,0.571
+kmeans_K8,paul15_clusters,8,0.342,0.586
+kmeans_K8,paul15_lineage,8,0.582,0.631

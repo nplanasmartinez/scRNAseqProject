@@ -1,6 +1,6 @@
-,Erythroid,Megakaryocyte,Neutrophil,Mono/DC,MEP,GMP,Basophil,Eosinophil,Lymphoid,suggested,biological_name
-0,-0.58,-0.5,1.75,0.97,0.29,1.72,0.14,1.3,-0.44,Neutrophil,
-1,1.75,-0.36,-0.46,-0.66,0.23,-0.59,-0.49,-0.18,-0.45,Erythroid,
-2,-0.46,-0.02,-0.56,-0.35,-0.8,-0.58,-0.8,-1.22,1.79,Lymphoid,
-3,-0.17,1.63,-0.16,-0.47,0.89,0.01,1.61,0.26,-0.44,Megakaryocyte,
-4,-0.54,-0.76,-0.57,0.52,-0.62,-0.54,-0.47,-0.17,-0.46,Mono/DC,
+cluster,n_cells,paper_labels,top_markers,suggested,biological_name,Erythroid,Megakaryocyte,Neutrophil,Mono/DC,MEP,GMP,Basophil,Eosinophil,Lymphoid
+0,1035,"14Mo 35%, 13Baso 26%, 15Mo 18%, 16Neu 16%","Prtn3, Mpo, Ctsg, Calr, Elane, P4hb",Neutrophil,"Myeloid: monocyte + neutrophil (Mpo, Elane, Prtn3)",-0.58,-0.5,1.75,0.97,0.29,1.72,0.14,1.3,-0.44
+1,1069,"2Ery 31%, 3Ery 23%, 5Ery 16%, 6Ery 12%, 4Ery 12%","Car2, Car1, Mt2, Ermap, Blvrb, Klf1",Erythroid,"Erythroid (Car2, Klf1, Ermap)",1.75,-0.36,-0.46,-0.66,0.23,-0.59,-0.49,-0.18,-0.45
+2,30,19Lymph 100%,"Ccl5, H2-K1, Cd52, Actb, Ctsw, H2-D1",Lymphoid,"Lymphoid, NK/T-like (Ccl5, Nkg7)",-0.46,-0.02,-0.56,-0.35,-0.8,-0.58,-0.8,-1.22,1.79
+3,568,"7MEP 25%, 10GMP 20%, 8Mk 12%, 12Baso 12%, 9GMP 11%","Gpr56, Apoe, Ptprcap, Gata2, Zyx, Ifitm1",Megakaryocyte,"Mixed progenitors: MEP + Mk + GMP + Baso (Gata2, Gpr56)",-0.17,1.63,-0.16,-0.47,0.89,0.01,1.61,0.26,-0.44
+4,28,11DC 100%,"Cd74, Ifi30, Actb, Id2, Cd52, Cst3",Mono/DC,"Dendritic cells (Cd74, MHC-II)",-0.54,-0.76,-0.57,0.52,-0.62,-0.54,-0.47,-0.17,-0.46
