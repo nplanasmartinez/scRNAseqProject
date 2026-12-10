@@ -1,11 +1,9 @@
 cluster,n_cells,paper_labels,top_markers,suggested,biological_name,Erythroid,Megakaryocyte,Neutrophil,Mono/DC,MEP,GMP,Basophil,Eosinophil,Lymphoid
-0,428,"7MEP 37%, 6Ery 33%, 5Ery 12%","Apoe, Vamp5, S100a10, Txnip, Car1, Ptprcap",MEP,"MEP / early erythroid (Apoe, Gata2, Car1)",0.07,-0.26,-0.44,-0.53,0.65,-0.55,-0.34,-0.23,-0.32
-1,523,"14Mo 49%, 13Baso 40%","Irf8, Lgals1, Emb, Prtn3, Tyrobp, H2afy",Mono/DC,"Monocyte-committed (Irf8, Ly6c2)",-0.76,-0.39,0.9,1.95,0.18,1.59,-0.01,-0.24,-0.31
-2,377,"3Ery 36%, 5Ery 27%, 4Ery 20%","Mt2, Car1, Ermap, Car2, Sphk1, Mt1",Erythroid,"Erythroid, intermediate (Mt2, Ermap, Klf1)",0.83,-0.34,-0.45,-0.55,0.47,-0.57,-0.35,-0.25,-0.32
-3,386,"16Neu 39%, 15Mo 38%, 14Mo 20%","Elane, Mpo, Ctsg, Prtn3, Gstm1, Alas1",Neutrophil,"Neutrophil-committed (Elane, Mpo, Ctsg)",-0.73,-0.33,2.3,-0.09,-0.03,1.8,0.09,-0.37,-0.31
-4,427,"2Ery 60%, 3Ery 21%, 4Ery 10%","Fam132a, Car2, Rhd, Mt2, Prdx2, Blvrb",Erythroid,"Erythroid, late (Fam132a, Rhd, Ctse)",1.21,-0.33,-0.49,-0.57,-0.12,-0.63,-0.42,-0.1,-0.32
-5,387,"10GMP 34%, 13Baso 21%, 9GMP 13%, 12Baso 11%","H2afy, Gpr56, Tmem176b, Laptm5, Cd27, Coro1a",Basophil,"GMP / early myeloid progenitors (Cd34, Cd27)",-0.68,-0.08,0.31,0.13,0.64,0.78,2.74,2.68,-0.31
-6,77,"2Ery 52%, 1Ery 43%","Ctse, Hba-a2, Hbb-b1, Prdx2, Fam132a, Car2",Erythroid,"Erythroid, most mature (Hba-a2, Hbb-b1)",1.8,-0.37,-0.52,-0.55,-0.8,-0.63,-0.34,-0.49,-0.32
-7,70,"8Mk 77%, 10GMP 11%","Serpina3f, Gpr56, Nrgn, Zyx, Itga2b, Pbx1",Megakaryocyte,"Megakaryocytes (Itga2b, Pf4)",-0.38,2.82,-0.46,-0.48,0.4,-0.62,-0.42,-0.09,-0.29
-8,29,19Lymph 100%,"Ccl5, H2-K1, Actb, Cd52, Ctsw, H2-D1",Lymphoid,"Lymphoid, NK/T-like (Ccl5, Nkg7)",-0.68,-0.29,-0.55,-0.21,-0.79,-0.6,-0.62,-0.8,2.85
-9,26,11DC 100%,"Cd74, Ifi30, Actb, H2-Aa, H2-Ab1, Id2",Mono/DC,"Dendritic cells (Cd74, MHC-II)",-0.67,-0.43,-0.59,0.89,-0.61,-0.57,-0.32,-0.11,-0.33
+0,465,"6Ery 33%, 7MEP 33%, 5Ery 11%","Apoe, Vamp5, Car1, S100a10, Txnip, Ptprcap",MEP,"MEP / early erythroid (Apoe, Gata2, Car1)",0.54,-0.29,-0.51,-0.65,0.74,-0.66,-0.47,-0.18,-0.36
+1,444,"14Mo 54%, 13Baso 34%","Irf8, Ly6c2, Lgals1, Prtn3, Emb, Tyrobp",Mono/DC,"Monocyte-committed (Irf8, Ly6c2)",-0.61,-0.42,0.79,1.7,-0.02,1.33,-0.11,-0.23,-0.36
+2,842,"2Ery 39%, 3Ery 26%, 5Ery 15%, 4Ery 13%","Car2, Fam132a, Mt2, Blvrb, Rhd, Ermap",Erythroid,"Erythroid (Car2, Klf1, Rhd)",2.21,-0.38,-0.57,-0.69,0.06,-0.71,-0.4,-0.31,-0.36
+3,390,"16Neu 39%, 15Mo 35%, 14Mo 19%","Mpo, Elane, Ctsg, Prtn3, Calr, Gstm1",Eosinophil,"Neutrophil-committed (Elane, Mpo, Ctsg)",-0.56,-0.36,1.96,-0.28,-0.04,1.5,0.21,2.28,-0.35
+4,463,"13Baso 29%, 10GMP 29%, 14Mo 13%, 12Baso 11%, 9GMP 10%","H2afy, Tmem176b, Laptm5, Cd34, Gpr56, Coro1a",Basophil,"GMP / early myeloid progenitors (Cd34, Gpr56)",-0.51,-0.22,0.11,0.16,0.54,0.66,2.35,-0.3,-0.34
+5,67,"8Mk 79%, 10GMP 12%","Serpina3f, Gpr56, Nrgn, Zyx, Itga2b, Pf4",Megakaryocyte,"Megakaryocytes (Itga2b, Pf4)",-0.11,2.46,-0.55,-0.62,0.35,-0.73,-0.48,-0.1,-0.33
+6,29,19Lymph 100%,"Ccl5, H2-K1, Actb, Cd52, Ctsw, H2-D1",Lymphoid,"Lymphoid, NK/T-like (Ccl5, Ctsw)",-0.47,-0.33,-0.63,-0.36,-0.87,-0.71,-0.67,-0.91,2.47
+7,30,11DC 100%,"Actb, Cd74, Cst3, H2-Ab1, Lsp1, Ifi30",Mono/DC,"Dendritic cells (Cd74, MHC-II)",-0.48,-0.45,-0.6,0.74,-0.76,-0.68,-0.43,-0.26,-0.37
